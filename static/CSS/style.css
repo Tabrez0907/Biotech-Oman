@@ -1,0 +1,237 @@
+/* Our Customers section styles */
+.customers-body {
+    text-align: center;
+}
+.customer-logos {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-top: 1.5em;
+}
+.customer-logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(0.2) contrast(1.1);
+    opacity: 0.85;
+    transition: filter 0.2s, opacity 0.2s;
+}
+.customer-logo:hover {
+    filter: none;
+    opacity: 1;
+}
+/* Flipbox styles for services */
+.flipbox-wrap {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 2em;
+}
+.flipbox {
+    background: transparent;
+    width: 270px;
+    height: 180px;
+    perspective: 1000px;
+    margin-right: 32px;
+}
+.flipbox-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 1s cubic-bezier(.4,2,.6,1);
+    transform-style: preserve-3d;
+}
+.flipbox:hover .flipbox-inner {
+    transform: rotateY(180deg);
+}
+.flipbox-front, .flipbox-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px #0001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f8ff;
+    color: #111;
+    padding: 1.5em;
+}
+.flipbox-front {
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.flipbox-back {
+    transform: rotateY(180deg);
+    font-size: 1rem;
+    font-weight: 400;
+    background: #f0f8ff;
+}
+
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-tagline {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #111;
+    letter-spacing: 1px;
+    margin: 0 0 0 8px;
+    display: flex;
+    align-items: center;
+    height: 70px;
+    text-shadow: none;
+}
+
+.logo {
+    height: 70px;
+    margin-right: 32px;
+    vertical-align: middle;
+    transition: height 0.2s;
+}
+#home {
+    background: #f0f8ff url('/static/image/home.png') no-repeat center center/cover;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+.home-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #fff;
+    text-shadow: 1px 1px 8px #000, 0 2px 8px #0008;
+}
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #036145;
+    margin-bottom: 0.5em;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.section-body {
+    max-width: 700px;
+    margin: 0 auto 2em auto;
+    font-size: 1.08rem;
+    color: #222;
+    line-height: 1.7;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px #0001;
+    padding: 2em 2em 1.5em 2em;
+}
+
+.service-list {
+    list-style: disc inside;
+    padding-left: 0;
+    margin: 0;
+}
+.service-list li {
+    margin-bottom: 0.7em;
+}
+html {
+    scroll-behavior: smooth;   /* THIS enables smooth drag scroll */
+}
+
+body {
+    margin: 0;
+    padding-top: 100px;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    height: 70px;
+    width: 95%;
+    background: #fff;
+    color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px #0001;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+}
+
+nav ul li a {
+    color: #111;
+    text-decoration: none;
+    font-weight: 400;
+    padding: 0.4em 1.1em;
+    border-radius: 22px;
+    transition: background 0.2s, color 0.2s;
+    display: inline-block;
+}
+.nav-contact {
+    background: #036145;
+    color: #fff !important;
+    font-weight: 500;
+    box-shadow: 0 2px 8px #03614522;
+}
+nav ul li a.nav-contact:hover {
+    background: #024b3a;
+    color: #fff;
+}
+
+.section {
+    scroll-margin-top: 80px;
+    padding-top: 120px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.typing-container {
+    font-size: 20px;
+}
+
+/* Typing text */
+.typing-text {
+    width: 40ch;
+    /* number of characters */
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid transparent; /* cursor now transparent */
+    animation:
+        typing 4s steps(40, end),
+        blink 0.7s step-end infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 40ch;
+    }
+}
+
+
+
+
+#about { background: #e0f7fa; }
+#services { background: #f1f8e9; }
+#contact { background: #fff3e0; }

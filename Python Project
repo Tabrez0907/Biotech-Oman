@@ -1,0 +1,13 @@
+medical_website/
+│
+├── app.py
+├── templates/
+│   ├── index.html
+│   ├── about.html
+│   ├── services.html
+│   └── contact.html
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── images/

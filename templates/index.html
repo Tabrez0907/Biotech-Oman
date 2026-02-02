@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Biotech Oman</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="{{ url_for('static', filename='image/logo.png') }}" alt="Biotech Medical Logo" class="logo">
+            <span class="header-tagline">Trusted Healthcare Services</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#" class="nav-link">Business Partnership</a></li>
+                <li><a href="#contact" class="nav-link nav-contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content">
+            <h2 class="home-title">Welcome to Biotech Oman</h2>
+            <div class="typing-container">
+                <p class="typing-text">Your Trusted Healthcare Partner in Oman</p>
+            </div>
+        </section>
+
+    <section id="about" class="content">
+        <h2 class="section-title">About Us</h2>
+        <div class="section-body">
+            <p>Biotech Oman is delivering high-quality, innovative healthcare solutions. Our experienced team partners with leading medical suppliers to ensure the best products and services for hospitals, clinics and healthcare professionals. We are committed to reliability, integrity, and excellence in every aspect of our business.</p>
+        </div>
+    </section>
+
+
+    <section id="services" class="content">
+        <h2 class="section-title">Our Services</h2>
+        <div class="section-body">
+            <div class="flipbox-wrap">
+                <div class="flipbox">
+                    <div class="flipbox-inner">
+                        <div class="flipbox-front">
+                            <h3>Consumables & Disposables</h3>
+                        </div>
+                        <div class="flipbox-back">
+                            <p>High-quality, certified medical consumables for daily clinical needs. Includes gloves, syringes, bandages, and more.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flipbox">
+                    <div class="flipbox-inner">
+                        <div class="flipbox-front">
+                            <h3>Sterile Procedure Packs</h3>
+                        </div>
+                        <div class="flipbox-back">
+                            <p>Customizable packs for surgical and medical procedures, ensuring safety and efficiency for healthcare professionals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flipbox">
+                    <div class="flipbox-inner">
+                        <div class="flipbox-front">
+                            <h3>General Surgery Products</h3>
+                        </div>
+                        <div class="flipbox-back">
+                            <p>Reliable instruments and supplies for a wide range of surgical specialties, supporting optimal patient outcomes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="customers" class="content">
+        <h2 class="section-title">Our Customers</h2>
+        <div class="section-body customers-body">
+            <p>We are proud to serve leading hospitals and healthcare organizations. Our customers trust us for quality, reliability.</p>
+            <!-- Example customer logos or testimonials can be added here -->
+            <div class="customer-logos">
+                <!-- <img src="{{ url_for('static', filename='image/customer1.png') }}" alt="Customer 1" class="customer-logo"> -->
+                <!-- <img src="{{ url_for('static', filename='image/customer2.png') }}" alt="Customer 2" class="customer-logo"> -->
+                <!-- Add more logos as needed -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-body">
+            <p><span style="font-size:1.2em;vertical-align:middle;">📧</span> <strong></strong> <a href="mailto:Biotechoman@gmail.com">info@biotechoman.com</a></p>
+                <p style="margin-bottom:0;"><span style="font-size:1.2em;vertical-align:middle;">📍</span> <strong>&nbsp;Office Address:</strong></p>
+                <div style="margin-left:2.2em; line-height:1.7;">
+                    Office No.1<br>
+                    Baitheserum Building<br>
+                    MBD Rawi, Sultanate of Oman<br>
+                    PO Box: 154
+                </div>
+        </div>
+    </section>
+    </main>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+    // Force reload and scroll to section on header nav click
+    document.querySelectorAll('.nav-link').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var href = link.getAttribute('href');
+            if (href && href.startsWith('#')) {
+                e.preventDefault();
+                window.location.href = window.location.pathname + href;
+            }
+        });
+    });
+    </script>
+</body>
+</html>
